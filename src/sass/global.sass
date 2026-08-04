@@ -1,0 +1,143 @@
+body
+   font-family: 'Montserrat', sans-serif
+   background: var(--color-bg)
+   font-weight: 400
+   font-size: 16px
+   line-height: 100%
+   color: var(--color-text-black)
+a
+   text-decoration: none
+   box-sizing: border-box
+   transition: 0.5s !important
+   &:hover 
+      color: var(--color-primary)
+:root 
+   --color-primary: #CC3D22
+   --color-secondary: #16514A
+   --color-tertiary: #00306F
+   --color-text-black: #000000
+   --color-text-white: #FFFFFF
+   --color-bg: #DBCAC2
+   --color-calendar: #d3c5b5
+.container
+   padding: 0 15px
+   width: 100%
+   max-width: 1270px
+   margin: 0 auto
+.d-flex, .q
+   display: flex
+.template-content
+   overflow: hidden
+   position: relative
+   display: flex
+   flex-direction: column
+   min-height: 100vh
+.hide
+   display: none !important
+footer
+   margin-top: auto
+section 
+   overflow: hidden
+h1
+   font-style: italic
+   font-weight: 400
+   font-size: clamp(40px, calc(24px + 5vw), 96px)
+   line-height: 92%
+   margin: 0
+   font-family: 'Jikharev'
+   color: var(--color-text-white)
+   width: 100%
+   max-width: 768px
+   span 
+      color: var(--color-primary)
+h2 
+   margin: 0
+   font-style: italic
+   font-weight: 400
+   font-family: 'Jikharev'
+   font-size: clamp(40px, calc(24px + 5vw), 96px)
+   line-height: 92%
+   color: var(--color-text-black)
+   width: 100%
+   max-width: 768px
+   span 
+      color: var(--color-primary)
+ul 
+   margin: 0
+   padding: 0
+   list-style-type: none
+p
+   margin: 0
+.svg, rect, line, circle
+   transition: 0.5s ease
+a
+   transition: color 0.5s ease
+   box-sizing: border-box
+li
+   a
+      transition: color 0.5s ease
+button
+   cursor: pointer
+   box-sizing: border-box
+textarea
+   transition: border 0.5s
+   box-sizing: border-box
+   &:focus
+      transition: border 0.5s
+      outline: none
+input
+   transition: 0.5s
+   box-sizing: border-box
+   border: 1px solid #fff
+   &:disabled
+      pointer-events: none
+      opacity: 0.5
+   &:focus 
+      transition: 0.5s
+   &:focus-visible
+      outline: initial
+path
+   transition: fill 0.5s, stroke 0.5s
+div 
+   box-sizing: border-box
+.icon 
+   transition: fill 0.5s, stroke 0.5s
+html * 
+   scrollbar-width: thin
+   scrollbar-color: blue green
+.prog__content
+   scrollbar-width: thin
+   scrollbar-color: transparent transparent
+*::-webkit-scrollbar,
+html *::-webkit-scrollbar 
+   height: 7px
+   width: 7px
+*::-webkit-scrollbar-track,
+html *::-webkit-scrollbar-track 
+   background: #E7E7E7
+   border-radius: 3px
+*::-webkit-scrollbar-thumb,
+html *::-webkit-scrollbar-thumb 
+   background-color: var(--color-primary)
+   border-radius: 6px
+.btn 
+   display: flex
+   align-items: center
+   justify-content: center
+   transition: 0.5s
+   box-sizing: border-box
+   padding: 0px 24px
+   width: max-content
+   height: 44px
+   color: var(--color-text-black)
+   background: var(--color-text-white)
+   border-radius: 60px
+   font-style: italic
+   font-weight: 400
+   font-size: 18px
+   line-height: 17px
+   text-align: center
+   font-family: 'Jikharev'
+   &:hover 
+      color: var(--color-text-white)
+      background: var(--color-primary)

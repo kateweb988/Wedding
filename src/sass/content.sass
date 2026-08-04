@@ -1,0 +1,1352 @@
+input::-webkit-input-placeholder 
+   color: rgba(250, 250, 255, 0.6) !important
+input::-moz-placeholder
+   color: rgba(250, 250, 255, 0.6) !important
+input:-ms-input-placeholder 
+   color: rgba(250, 250, 255, 0.6) !important
+input:-moz-placeholder 
+   color: rgba(250, 250, 255, 0.6) !important
+.swiper-button-next:after, .swiper-rtl .swiper-button-prev:after, .swiper-button-prev:after, .swiper-rtl .swiper-button-next:after
+   display: none
+.swiper-pagination
+   display: flex
+   justify-content: center
+   bottom: 19px
+   position: absolute
+   z-index: 2
+.swiper-pagination-bullet
+   width: 52px
+   height: 2px
+   background-color: #ffffff
+   opacity: 0.2
+.swiper-pagination-bullet-active
+   background-color: green !important
+   opacity: 1
+.main 
+   padding: 60px 0 98px
+   position: relative
+   &__bg 
+      position: absolute
+      top: 0
+      left: 0
+      width: 100%
+      height: 100%
+      object-fit: cover 
+      object-position: center
+      z-index: -1
+   &__head
+      display: flex
+      align-items: center
+      justify-content: space-between
+      p 
+         font-family: 'Jikharev'
+         font-style: italic
+         font-weight: 400
+         font-size: 32px
+         line-height: 30px
+         font-family: 'Jikharev'
+         color: var(--color-text-white)
+   &__content 
+      width: 100%
+      max-width: 543px
+      margin-top: 487px
+      margin-top: 30.5rem
+      p 
+         margin-top: 39px
+         font-weight: 400
+         font-size: clamp(16px, calc(14px + 0.7vw), 24px)
+         line-height: 29px
+         color: var(--color-text-white)
+         span 
+            font-weight: bold
+   &__btn 
+      display: flex
+      align-items: center
+      justify-content: center
+      width: 134px
+      height: 44px
+      background: #FFFFFF
+      border-radius: 60px
+      font-style: italic
+      font-weight: 400
+      font-size: 18px
+      line-height: 17px
+      text-align: center
+      letter-spacing: 3px
+      font-family: 'Jikharev'
+      color: #000000
+      position: relative
+      top: 2px
+      .svg 
+         margin-left: 4px
+      &:hover 
+         background: var(--color-primary)
+         color: var(--color-text-white)
+         .svg 
+            path 
+               stroke: var(--color-text-white)
+.menu 
+   position: fixed
+   top: 0
+   right: 0
+   width: 50%
+   height: 100%
+   padding: 157px 40px 0
+   background: var(--color-primary)
+   transform: translateX(200%)
+   transition: transform 0.5s
+   z-index: 2101
+   overflow: hidden
+   &.active 
+      transform: translateY(0)
+   &__bg 
+      position: absolute
+      bottom: 0
+      left: 0
+      width: 100%
+   &__title 
+      font-style: italic
+      font-weight: 500
+      line-height: 100%
+      text-align: center
+      color: #FFFFFF
+      font-family: 'Jikharev'
+      font-size: 48px
+      margin-bottom: 45px
+   ul 
+      display: flex
+      flex-direction: column 
+      text-align: center
+      gap: 30px
+      position: relative
+      z-index: 2
+      li 
+         a
+            font-family: 'Jikharev'
+            font-style: italic
+            font-weight: 400
+            font-size: 20px
+            line-height: 19px
+            text-align: center
+            color: var(--color-text-white)
+            opacity: 0.7
+            &:hover 
+               opacity: 1
+   &__close 
+      margin: 100px auto 0
+      position: relative
+      z-index: 3
+      &:hover 
+         background: var(--color-text-black)
+.calendar 
+   padding: 100px 0 80px
+   background: var(--color-calendar)
+   h2 
+      margin: 0 auto 38px
+      color: var(--color-primary)
+      text-align: center
+   h3 
+      margin-top: 0
+      margin-bottom: 61px
+      font-size: clamp(16px, calc(14px + 0.7vw), 24px)
+      font-weight: 400
+      color: var(--color-text-black)
+      text-align: center
+   &__wrap 
+      width: 100%
+      max-width: 1120px
+      margin: 0 auto
+      position: relative
+   &__head, &__body  
+      display: grid 
+      grid-template-columns: repeat(7, 1fr) 
+   &__head  
+      div  
+         height: 95px 
+         display: flex 
+         justify-content: flex-start
+         border-right: 1px solid rgba(0, 0, 0, 0.2) 
+         border-bottom: 1px solid rgba(0, 0, 0, 0.2) 
+         font-weight: 500
+         font-size: clamp(16px, calc(11.43px + 1.43vw), 32px)
+         opacity: 0.6
+         padding: 27px 0 0 32px
+         color: var(--color-text-black)
+         &:last-child  
+            border-right: none 
+   &__day  
+      aspect-ratio: 1.33 
+      padding: 27px 0 0 32px
+      display: flex 
+      border-right: 1px solid rgba(0, 0, 0, 0.2) 
+      border-bottom: 1px solid rgba(0, 0, 0, 0.2) 
+      opacity: 0.5
+      font-size: clamp(16px, calc(14px + 0.7vw), 24px)
+      font-weight: 400
+      font-family: 'Jikharev'
+      color: var(--color-text-black)
+      &:nth-child(7n)  
+         border-right: none 
+      &:nth-last-child(-n + 7)  
+         border-bottom: none 
+      &:nth-child(n+28)
+         aspect-ratio: 1.33 
+      &.active 
+         color: var(--color-text-white)
+         opacity: 1
+         background: var(--color-primary)
+         position: relative 
+         &:after 
+            content: "День свадьбы"
+            display: block
+            font-family: 'Jikharev'
+            font-size: clamp(24px, calc(21.71px + 0.71vw), 32px)
+            font-weight: 400
+            color: var(--color-text-white)
+            line-height: 24px
+            letter-spacing: 0.43px
+            position: absolute
+            bottom: 6px
+            right: -43px
+            width: 100%
+            max-width: 137px
+            transform: rotate(-23deg)
+   &__pic 
+      position: absolute
+      z-index: 2
+      object-fit: cover 
+      object-position: center
+      &_1 
+         left: -80px
+         bottom: 5px
+         width: 303px
+         height: 285px
+      &_2
+         width: 246px
+         left: -107px
+         top: 33px
+         opacity: 0.5
+         height: 231px
+      &_3
+         right: 67px
+         top: 89px
+         width: 182px
+         height: 207px
+      &_4
+         height: 370px
+         right: -235px
+         top: -52px
+         opacity: 0.5
+         width: 267px
+      &_5
+         width: 426px
+         height: 631px
+         opacity: 0.5
+         left: -208px
+         bottom: -246px
+         z-index: 1
+      &_6
+         left: 0
+         top: 0
+   &__timer 
+      position: absolute
+      bottom: -332px
+      right: -333px
+      transform: rotate(-17deg)
+      width: 400px
+      height: 464px
+      img 
+         transform: rotate(16deg)
+         position: absolute
+         top: -299px
+         left: -125px
+         z-index: -1
+   &__sub 
+      font-size: 24px
+      line-height: 100%
+      font-weight: 400
+      font-family: 'Jikharev'
+      color: var(--color-primary)
+      letter-spacing: 1px
+      margin: 40px 0 0 117px
+   &__text 
+      position: absolute
+      top: 157px
+      left: 109px
+      font-weight: 400
+      font-size: 20px
+      line-height: 20px
+      letter-spacing: 0.04em
+      color: var(--color-text-black)
+      opacity: 0.2
+      transform: rotate(-18.31deg)
+      font-family: '129 Kosmos'
+      width: 100%
+      max-width: 109px
+.timer 
+   display: flex
+   gap: 23px
+   &__item 
+      span 
+         display: block
+         font-size: 36px
+         font-family: 'Jikharev'
+         line-height: 100%
+         font-weight: 400
+         color: var(--color-text-black)
+         letter-spacing: 0.36px
+      p 
+         font-size: 14px
+         line-height: 100%
+         font-family: 'Jikharev'
+         font-weight: 400
+         color: var(--color-text-black)
+         letter-spacing: 0.14px
+.greeting
+   padding: 99px 0 0px 
+   h2 
+      text-align: center
+      margin: 0 auto
+   &__images 
+      display: flex
+      align-items: center
+      justify-content: center
+      position: relative
+      min-height: 556px
+      z-index: 3
+      gap: 0
+      left: -84px
+      img 
+         margin-left: -80px
+         object-fit: cover 
+         object-position: center
+         &:first-child
+            margin-left: 0
+            top: 10px
+            z-index: 0
+            position: relative
+            width: 324px
+         &:nth-child(2)
+            margin: -170px -100px 0 -214px
+            z-index: 3
+            width: 313px
+         &:nth-child(3)
+            width: 636px
+            margin-right: -192px
+            left: -54px
+            position: relative
+            top: 3px
+            z-index: 2
+         &:nth-child(4)
+            width: 331px
+            z-index: 3
+            position: relative
+            top: 16px
+   &__bottom 
+      position: relative
+      z-index: 4
+      background: #DBCAC2
+      padding: 58px 0 80px
+      margin-top: -227px
+      img 
+         position: absolute
+         width: 100%
+         height: 100%
+         object-fit: cover
+         z-index: 0
+         top: 0
+         left: 0
+      p 
+         margin: 0 auto 
+         text-align: center
+         position: relative
+         z-index: 4
+         font-size: clamp(16px, calc(14px + 0.7vw), 24px)
+         font-weight: 400
+         color: #000000
+         line-height: 38px
+         width: 100%
+         max-width: 707px
+         span 
+            font-weight: 700
+.gallery 
+   background: var(--color-primary)
+   padding: 100px 0
+   &__sub 
+      font-size: clamp(16px, calc(14px + 0.7vw), 24px)
+      font-weight: 400
+      line-height: 38px
+      width: 100%
+      max-width: 520px
+      margin-bottom: 60px
+   h2, p 
+      color: var(--color-text-white)
+   h2 
+      margin-bottom: 40px
+   .swiper-gallery
+      height: 666px
+      overflow: visible
+      .swiper-slide 
+         height: 100%
+         img 
+            width: 100%
+            height: 100%
+            object-fit: cover 
+            object-position: center
+.meet 
+   position: relative
+   &__pic
+      object-fit: cover 
+      object-position: center
+      width: 100%
+      height: 1024px
+      z-index: 0
+   &__bg 
+      position: absolute
+      top: 0
+      left: 0
+      width: 100%
+      object-fit: cover 
+      object-position: center
+      mix-blend-mode: difference
+      height: 100%
+      z-index: 2
+   &__wrap 
+      position: relative
+      padding: 71px 0
+      background: black
+      margin-top: -373px
+      h2 
+         color: var(--color-text-white)
+         margin-bottom: 40px
+         position: relative
+         z-index: 3
+         letter-spacing: 0.1rem
+      p 
+         color: var(--color-text-white)
+         font-weight: 400
+         font-size: clamp(16px, calc(14px + 0.7vw), 24px)
+         line-height: 38px
+         width: 100%
+         max-width: 886px
+         z-index: 3
+         position: relative
+         span 
+            font-weight: bold
+.prog 
+   padding: 60px 0 0
+   overflow: hidden
+   .container 
+      position: relative
+   &__content
+      display: none
+      max-height: 523px
+      min-height: 523px
+      overflow-y: auto
+      margin-top: 36px
+      padding-bottom: 60px
+      &.active 
+         display: flex
+         flex-direction: column 
+         gap: 5px
+   .select 
+      position: relative
+      width: max-content
+      margin-bottom: 109px
+      &.active 
+         .select__list 
+            opacity: 1
+            visibility: visible
+            transform: translateY(0)
+      &__current 
+         width: 100%
+         padding: 0 25px
+         display: flex
+         align-items: center
+         justify-content: center
+         cursor: pointer
+         height: 44px
+         background: #ffffff
+         border: none
+         border-radius: 60px
+         font-style: italic
+         font-weight: 400
+         font-size: 18px
+         line-height: 17px
+         font-family: 'Jikharev'
+         color: var(--color-primary)
+         letter-spacing: 0.05rem
+         &:after 
+            content: ""
+            width: 14px
+            height: 8px
+            background: url("../img/arr.svg") center / contain no-repeat
+            transition: .3s
+            margin-left: 12px
+            position: relative
+            top: 1px
+      &__list 
+         position: absolute
+         left: 0
+         right: 0
+         top: calc(100% + 8px)
+         background: #fff
+         border: 1px solid rgba(0,0,0,.15)
+         opacity: 0
+         visibility: hidden
+         transform: translateY(10px)
+         transition: .3s
+         z-index: 30
+         border-radius: 20px
+         overflow: hidden
+      &__item 
+         width: 100%
+         padding: 15px 20px
+         text-align: left
+         background: none
+         border: none
+         cursor: pointer
+         transition: .2s
+         font-weight: 400
+         font-size: 18px
+         line-height: 17px
+         font-family: 'Jikharev'
+         color: var(--color-primary)
+         letter-spacing: 0.05rem
+         &.active 
+            background: var(--color-primary)
+            color: var(--color-text-white)
+   h2 
+      margin-bottom: 38px
+   &__sub 
+      font-size: clamp(16px, calc(14px + 0.7vw), 24px)
+      font-weight: 400
+      color: var(--color-text-black)
+      line-height: 38px
+      width: 100%
+      max-width: 557px
+   &__item 
+      width: 100%
+      max-width: 616px
+      h3 
+         font-size: clamp(24px, calc(21.7px + 0.71vw), 32px)
+         line-height: 100%
+         font-family: 'Jikharev'
+         font-weight: 400
+         color: var(--color-text-black)
+         margin-bottom: 18px
+         width: 100%
+         max-width: 574px
+      p 
+         margin-bottom: 18px
+         font-size: 16px
+         font-weight: 400
+         color: var(--color-text-black)
+         line-height: 28px
+   &__flex 
+      display: flex
+      align-items: center
+      gap: 28px
+      a 
+         font-size: 14px
+         font-weight: 400
+         color: var(--color-primary)
+         border-bottom: 1px solid var(--color-primary)
+         &:hover 
+            color: var(--color-text-black)
+            border-bottom: 1px solid var(--color-text-black)
+      p 
+         font-size: 14px
+         font-weight: 400
+         color: var(--color-primary)
+         border-bottom: 1px solid var(--color-primary)  
+   &__pic 
+      position: absolute
+      bottom: 0px
+      right: -85px
+      z-index: 2
+      height: 100%
+      max-width: 42.35%
+      object-fit: cover 
+      object-position: center
+   &__cloud1
+      position: absolute
+      width: 168px
+      position: absolute
+      top: 59px
+      right: 184px
+   &__cloud2
+      width: 307px
+      position: absolute
+      top: 170px
+      right: -49px
+      z-index: 1
+.faq 
+   padding: 100px 0 50px
+   h2 
+      margin-bottom: 80px
+      letter-spacing: 0.1rem
+   &__item 
+      padding-bottom: 27px
+      margin-bottom: 27px
+      border-bottom: 1px solid rgba(0,0,0,0.10)
+      &:last-child
+         border: none 
+         margin-bottom: 0
+         padding-bottom: 0
+      h3 
+         font-size: clamp(24px, calc(21.7px + 0.71vw), 32px)
+         line-height: 100%
+         font-weight: 400
+         font-family: 'Jikharev'
+         color: var(--color-text-black)
+         margin-bottom: 18px
+         margin-top: 0
+         width: 100%
+         max-width: 650px
+      p 
+         width: 100%
+         max-width: 1022px
+         opacity: 0.8
+         font-size: 16px
+         font-weight: 400
+         color: var(--color-text-black)
+         line-height: 28px
+         a 
+            color: var(--color-text-black)
+            border-bottom: 1px solid var(--color-text-black)
+            &:hover 
+               color: var(--color-primary)
+               border-bottom: 1px solid var(--color-primary)
+.guest
+   padding: 70px 0
+   position: relative
+   background: var(--color-primary)
+   h2 
+      color: var(--color-text-white)
+      text-align: center
+      margin: 0 auto 48px
+   .guest-select 
+      position: relative
+      width: 100%
+      max-width: 203px
+      margin: 0 auto 89px
+      &.active 
+         .guest-select__list
+            opacity: 1
+            visibility: visible
+            transform: translateY(0)
+      &__current 
+         width: 100%
+         padding: 0 25px
+         display: flex
+         align-items: center
+         justify-content: center
+         cursor: pointer
+         height: 44px
+         background: #ffffff
+         border: none
+         border-radius: 60px
+         font-style: italic
+         font-weight: 400
+         font-size: 18px
+         line-height: 17px
+         font-family: 'Jikharev'
+         color: var(--color-primary)
+         letter-spacing: 0.05rem
+         &:after 
+            content: ""
+            width: 14px
+            height: 8px
+            background: url("../img/arr.svg") center / contain no-repeat
+            transition: .3s
+            margin-left: 12px
+            position: relative
+            top: 1px
+         .guest-select__text
+            display: inline
+      &__list 
+         position: absolute
+         left: 0
+         right: 0
+         top: calc(100% + 8px)
+         background: #fff
+         border: 1px solid rgba(0,0,0,.15)
+         opacity: 0
+         visibility: hidden
+         transform: translateY(10px)
+         transition: .3s
+         z-index: 30
+         border-radius: 20px
+         overflow: hidden
+         width: 100%
+      &__item 
+         width: 100%
+         padding: 15px 20px
+         text-align: left
+         background: none
+         border: none
+         cursor: pointer
+         transition: .2s
+         font-weight: 400
+         font-size: 18px
+         line-height: 17px
+         font-family: 'Jikharev'
+         color: var(--color-primary)
+         letter-spacing: 0.05rem
+         &.active 
+            background: var(--color-primary)
+            color: var(--color-text-white)
+      &__text 
+         flex: 1
+         min-width: 0
+         overflow: hidden
+         white-space: nowrap
+         text-overflow: ellipsis
+         display: flex
+   &__bg 
+      position: absolute
+      top: 0
+      left: 0
+      width: 100%
+      height: 100%
+      z-index: 0
+      object-fit: cover 
+      object-position: center
+      opacity: 0.25
+   .switch
+      display: flex
+      align-items: center
+      cursor: pointer
+      user-select: none
+      width: 190px
+      justify-content: space-between
+      margin: 0 auto
+      input
+         display: none
+      &__slider
+         width: 44px
+         height: 24px
+         background: rgba(255,255,255,0.10)
+         border-radius: 60px
+         position: relative
+         transition: .3s
+         flex-shrink: 0
+         order: 2
+         &:before
+            content: ""
+            position: absolute
+            left: 4px
+            top: 4px
+            transition: .3s
+            width: 16px
+            height: 16px
+            opacity: 0.3
+            background: #ffffff
+            border-radius: 50%
+      input:checked + .switch__slider
+         background: var(--color-text-white)
+      input:checked + .switch__slider:before
+         transform: translateX(21px)
+         background: var(--color-primary)
+         opacity: 1
+      &__text
+         font-size: 14px
+         line-height: 1.4
+         color: var(--color-text-white)
+         order: 1
+   &__switches 
+      display: flex
+      flex-direction: column 
+      gap: 10px
+   &__form 
+      position: relative
+      z-index: 4
+      &_btn 
+         max-width: 1080px 
+         width: 100%
+         margin: 70px auto 0
+         border: none
+         height: 56px
+         transition: 0.5s
+         &:hover 
+            background: var(--color-text-black)
+   &__radios
+      display: flex
+      flex-direction: column
+      gap: 10px
+   &__radio
+      display: flex
+      align-items: center
+      cursor: pointer
+      user-select: none
+      width: 190px
+      justify-content: space-between
+      margin: 0 auto
+      input
+         display: none
+      &-box
+         width: 24px
+         height: 24px
+         background: rgb(214,82,51)
+         border-radius: 50%
+         position: relative
+         flex-shrink: 0
+         transition: .3s
+         order: 2
+         &:before
+            content: ""
+            position: absolute
+            inset: 0
+            background: url("../img/check2.svg") center / contain no-repeat
+            transform: scale(0)
+            transition: .25s
+      input:checked + .guest__radio-box:before
+         transform: scale(1)
+      &-text
+         color: var(--color-text-white)
+         font-size: 14px
+   &__content 
+      display: flex
+      justify-content: center
+      gap: 27px
+      flex-wrap: wrap
+   &__item 
+      border: 1px solid var(--color-text-white)
+      border-radius: 36px
+      padding: 30px 65px
+      width: 27.581%
+      h3 
+         margin-top: 0
+         margin-bottom: 24px
+         font-family: 'Jikharev'
+         font-size: 24px
+         font-weight: 400
+         line-height: normal
+         text-align: left
+         color: var(--color-text-white)
+      &_2, &_3, &_4, &_6
+         padding: 30px 73px
+      &_5
+         padding: 30px 86px
+      &_6 
+         padding: 30px 85px
+         .guest__radios
+            gap: 14px
+         .guest__radio
+            width: 164px
+   &__checks
+      display: flex
+      flex-direction: column
+      gap: 14px
+   &__check
+      display: flex
+      align-items: center
+      cursor: pointer
+      user-select: none
+      width: 164px
+      justify-content: space-between
+      margin: 0 auto
+      input
+         display: none
+      &-box
+         width: 24px
+         height: 24px
+         background: rgb(214,82,51)
+         border-radius: 5px
+         position: relative
+         flex-shrink: 0
+         transition: .3s
+         order: 2
+         &:before
+            content: ""
+            position: absolute
+            inset: 0
+            background: url("../img/check.svg") center / contain no-repeat
+            transform: scale(0)
+            transition: .25s
+      input:checked + .guest__check-box:before
+         transform: scale(1)
+      &-text
+         color: var(--color-text-white)
+         font-size: 14px
+   &__sub 
+      font-size: 12px
+      font-weight: 500
+      color: var(--color-text-white)
+      margin-top: 52px
+      white-space: nowrap
+      margin-left: -33px
+   &__field
+      textarea
+         width: 100%
+         min-height: 164px
+         padding: 26px 0 0 20px
+         font-size: 12px
+         font-weight: 330
+         color: var(--color-text-white)
+         resize: none
+         outline: none
+         transition: .3s
+         background: rgba(255,255,255,0.10)
+         border: 1px solid rgba(255,255,255,0.30)
+         border-radius: 24px
+         &::placeholder
+            color: rgba(255, 255, 255, .5)
+   &__input 
+      width: 211px
+      height: 50px
+      background: rgba(255,255,255,0.10)
+      border: 1px solid rgba(255,255,255,0.30)
+      border-radius: 24px
+      padding-left: 20px
+      font-size: 12px
+      font-weight: 330
+      color: var(--color-text-white)
+.wish 
+   overflow: hidden
+   padding: 95px 0 
+   &__wrap 
+      position: relative
+      h2 
+         margin-bottom: 36px
+      p 
+         font-weight: 400
+         font-size: clamp(16px, calc(14px + 0.7vw), 24px)
+         line-height: 29px
+         color: var(--color-text-black)
+         margin-bottom: 40px
+         width: 100%
+         max-width: 500px
+      img 
+         position: absolute
+         top: -245px
+         right: -198px
+         width: 64.4%
+         object-fit: contain
+         object-position: center
+         height: 727px
+.info 
+   padding: 160px 0 
+   overflow: hidden
+   &__wrap 
+      position: relative
+      a 
+         font-style: italic
+         font-weight: 400
+         font-size: 48px
+         color: var(--color-text-black)
+         line-height: 46px
+         font-family: 'Jikharev'
+         display: block
+         margin-bottom: 25px
+         width: max-content
+         &:hover 
+            color: var(--color-primary)
+      p 
+         font-weight: 400
+         width: 100%
+         max-width: 480px
+         font-size: 16px
+         line-height: 20px
+         color: var(--color-text-black)
+      
+      img 
+         position: absolute
+         top: -161px
+         right: -104px
+         width: 36.54%
+         object-fit: contain
+         object-position: center
+         height: 423px
+.thanks 
+   padding: 80px 0 90px
+   background: var(--color-primary)
+   text-align: center
+   h2 
+      text-align: center
+      color: var(--color-text-white)
+      margin: 0 auto 37px
+      max-width: 886px
+   p 
+      text-align: center
+      color: var(--color-text-white)
+      margin-bottom: 55px
+      font-weight: 400
+      font-size: clamp(16px, calc(14px + 0.7vw), 24px)
+      line-height: 29px
+      color: #FFFFFF
+   span 
+      color: var(--color-text-white)
+      font-style: italic
+      font-weight: 400
+      font-size: 32px
+      line-height: 30px
+      font-family: 'Jikharev'
+      color: #FFFFFF
+.location
+   position: relative
+   background: var(--color-primary)
+   &__top
+      padding: 169px 0 195px
+      h2, h3
+         color: #fff
+         text-align: center
+      h2
+         margin: 0px auto 44px
+      h3
+         margin: 0
+         font-size: clamp(16px, calc(14px + 0.7vw), 24px)
+         font-weight: 400
+   &__wrap
+      position: relative
+      display: flex
+      align-items: stretch
+      min-height: 512px
+      overflow: hidden
+   &__map
+      position: absolute
+      left: 0
+      top: 0
+      width: 70%
+      height: 100%
+      #map
+         width: 100%
+         height: 100%
+   &__area
+      position: relative
+      z-index: 5
+      margin-left: auto
+      width: 30.4%
+      background: var(--color-bg)
+      min-height: 512px
+      padding: 69px 109px 10px 63px
+      display: flex
+      flex-direction: column
+      &:after
+         content: ""
+         position: absolute
+         right: -500%
+         top: 0
+         width: 500%
+         height: 100%
+         background: var(--color-bg)
+   &__content
+      .prog__flex
+         flex-direction: column 
+         align-items: flex-start
+         gap: 17px
+         small 
+            color: var(--color-primary)
+            font-size: 14px
+         a 
+            pointer-events: none
+      h3 
+         font-style: italic
+         font-weight: 400
+         font-size: clamp(24px, calc(21.7px + 0.71vw), 32px)
+         line-height: 103%
+         text-transform: uppercase
+         color: var(--color-text-black)
+         margin-top: 0
+         margin-bottom: 21px
+         font-family: 'Jikharev'
+         text-transform: none
+         width: 100%
+         max-width: 254px
+      p 
+         font-weight: 400
+         font-size: 16px
+         line-height: 28px
+         color: #000000
+         opacity: 0.8
+         margin-bottom: 15px  
+         text-transform: none
+   &__info
+      display: none
+      &.active
+         display: block
+         animation: fade .35s
+.location-select
+   width: max-content
+   padding: 0 25px
+   display: flex
+   align-items: center
+   justify-content: center
+   cursor: pointer
+   height: 44px
+   background: #ffffff
+   border: none
+   border-radius: 60px
+   font-style: italic
+   font-weight: 400
+   font-size: 18px
+   line-height: 17px
+   font-family: "Jikharev"
+   color: var(--color-primary)
+   letter-spacing: 0.05rem
+   margin-top: 40px
+   &:after 
+      content: ""
+      width: 14px
+      height: 8px
+      background: url("../img/arr.svg") center / contain no-repeat
+      transition: .3s
+      margin-left: 12px
+      position: relative
+      top: 1px
+      flex: 1 0 auto 
+      max-width: 14px
+   svg
+      transition: .35s
+   &__text
+      overflow: hidden
+      text-overflow: ellipsis
+      white-space: nowrap
+      max-width: 100px
+.location-menu
+   position: fixed
+   top: 0
+   right: 0
+   width: 50%
+   height: 100%
+   padding: 157px 40px 0
+   background: var(--color-text-black)
+   transform: translateX(200%)
+   transition: transform 0.5s
+   z-index: 2101
+   overflow: hidden
+   &.active
+      transform: translateX(0%)
+      .location-select svg
+         transform: rotate(180deg)
+   &__title
+      font-style: italic
+      font-weight: 500
+      line-height: 100%
+      text-align: center
+      color: #FFFFFF
+      font-family: 'Jikharev'
+      font-size: 48px
+      margin-bottom: 48px
+   &__list
+      display: flex
+      flex-direction: column 
+      text-align: center
+      gap: 35px
+      position: relative
+      z-index: 2
+      button
+         font-family: 'Jikharev'
+         font-style: italic
+         font-weight: 400
+         font-size: 20px
+         line-height: 19px
+         text-align: center
+         color: var(--color-text-white)
+         opacity: 0.7
+         &:hover 
+            opacity: 1
+   &__close 
+      margin: 200px auto 0
+      position: relative
+      border: none
+      z-index: 3
+      &:hover 
+         background: var(--color-primary)
+   &__item
+      border: none
+      background: transparent
+      cursor: pointer
+      text-align: left
+      color: rgba(255,255,255,.55)
+      transition: .3s
+      font-size: 20px
+      &:hover
+         color: #fff
+      &.active
+         color: #fff
+   @keyframes fade
+      from
+         opacity: 0
+         transform: translateY(15px)
+
+      to
+         opacity: 1
+         transform: translateY(0)
+.site-overlay  
+   position: fixed 
+   inset: 0 
+   background: linear-gradient(0deg, rgba(0,0,0,.7), rgba(0,0,0,.7)) 
+   opacity: 0 
+   visibility: hidden 
+   pointer-events: none 
+   z-index: 2100 
+   transition: opacity .3s ease, visibility .3s ease 
+   &.active  
+      opacity: 1 
+      visibility: visible 
+      pointer-events: auto 
+body.no-scroll 
+   overflow: hidden
+.glightbox-container, .glightbox-clean .gslide-media, .glightbox-mobile .glightbox-container 
+   z-index: 2200 !important
+.history 
+   background: url("../img/noise.webp") center / cover no-repeat
+   padding: 72px 0 100px
+   h2 
+      margin-bottom: 40px
+      letter-spacing: 0.05rem
+   &__content
+      width: 100%
+      max-width: 559px
+   &__text 
+      font-weight: 400
+      font-size: clamp(16px, calc(14px + 0.7vw), 24px)
+      line-height: 38px
+      color: #000000
+      margin-bottom: 69px
+   &__sub 
+      font-style: italic
+      font-weight: 400
+      font-size: clamp(16px, calc(14px + 0.7vw), 24px)
+      line-height: 38px
+      color: var(--color-text-black)
+      font-family: 'Jikharev'
+   &__info 
+      display: flex
+      align-items: flex-end
+      justify-content: space-between
+   .go_to 
+      position: relative
+      top: 10px
+      &:hover 
+         .svg 
+            path 
+               fill: var(--color-primary)
+   &__images 
+      position: relative
+      margin-bottom: 108px
+   .history__arrow 
+      position: absolute
+      top: -177px
+      right: -102px
+      width: 1096px
+      height: 826px
+   .history__mask 
+      position: absolute 
+      inset: 0 
+      overflow: hidden 
+      -webkit-mask: url("../img/arrow-mask.svg") center/contain no-repeat 
+      mask: url("../img/arrow-mask.svg") center/contain no-repeat 
+   .history__img-wrap
+      position: absolute
+      top: 126px
+      bottom: 0
+      overflow: hidden
+   .history__img-wrap--1
+      left: 0
+      width: 310px
+   .history__img-wrap--2
+      left: 310px
+      width: 511px
+   .history__img-wrap--3
+      top: 91px
+      left: 820px
+      width: 301px
+   .history__img
+      width: 100%
+      height: 100%
+      object-position: center
+      object-fit: cover
+.dress
+   padding-top: 100px 
+   position: relative
+   &__sub 
+      width: 100%
+      max-width: 533px 
+      font-size: clamp(16px, calc(14px + 0.7vw), 24px)
+      font-weight: 400
+      color: var(--color-text-black)
+      line-height: 38px
+      margin-bottom: 137px
+   h2 
+      margin-bottom: 38px
+   &__wrap 
+      position: relative
+   &__bg 
+      position: absolute
+      top: 0
+      right: 0
+      height: 100%
+      max-width: 510px
+      object-fit: cover 
+      object-position: center
+   &__color 
+      width: 60px
+      height: 60px
+      background: #ff0000
+      border-radius: 50%
+      margin-left: 16px
+      flex: 1 0 auto 
+      max-width: 60px
+   &__tv 
+      position: relative
+   &__area 
+      position: relative
+   &__pic
+      width: 386px
+      height: 305px
+      border-radius: 36px 26px 41px 41px
+      overflow: hidden
+      position: absolute
+      top: 44px
+      left: 47px
+      z-index: 0
+      object-fit: cover 
+      object-position: center
+   &__info 
+      display: flex
+      align-items: center
+      position: absolute
+      top: 262px
+      left: 207px
+      z-index: 2
+      p 
+         font-weight: 400
+         width: 100%
+         max-width: 129px
+         font-size: clamp(16px, calc(14px + 0.7vw), 24px)
+         line-height: 110%
+         font-family: 'Jikharev'
+         color: var(--color-text-white)
+   &__content 
+      display: flex
+      align-items: flex-end
+      position: relative
+      bottom: -2px
+   &__per 
+      position: relative
+   &__text  
+      position: absolute
+      left: 165px
+      top: 16px
+      width: 100%
+      max-width: 207px
+      font-style: italic
+      font-family: 'Jikharev'
+      font-weight: 400
+      font-size: 32px
+      line-height: 24px
+      color: var(--color-primary)
+      transform: rotate(19.25deg)
+   &__man 
+      margin-left: 255px
+      width: 386px
+      max-height: 366px 
+      object-fit: contain
+
+
+
+     
+

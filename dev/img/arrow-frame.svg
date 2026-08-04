@@ -1,0 +1,25 @@
+<svg
+    width="1096"
+    height="826"
+    viewBox="0 0 1096 826"
+    xmlns="http://www.w3.org/2000/svg"
+>
+    <path
+        fill="#d7a79a"
+        fill-rule="evenodd"
+        clip-rule="evenodd"
+        d="
+            M0 340.391
+            L1096 0
+            L1096 826
+            L0 472.055
+            Z
+
+            M11 340.369
+            L1096 57.6963
+            L1096 768.251
+            L11 472.025
+            Z
+        "
+    />
+</svg>
