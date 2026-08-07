@@ -97,7 +97,12 @@
 						Л&Е
 					</p>
 					<a href="#" class="main__btn">
-						Меню <img src="img/menu.svg" alt="" class="svg">
+						Меню 
+						<svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg">
+							<path d="M23.332 8.16699L4.66537 8.16699" stroke="black" stroke-linecap="square"/>
+							<path d="M23.332 14L4.66537 14" stroke="black" stroke-linecap="square"/>
+							<path d="M23.332 19.833L4.66537 19.833" stroke="black" stroke-linecap="square"/>
+						</svg>
 					</a>
 				</div>
 				<div class="main__content" >
@@ -247,7 +252,7 @@
 								<p>
 									Ярко красный
 								</p>
-								<span class="dress__color"></span>
+								<img src="img/color.webp" alt="" class="dress__color">
 							</div>
 						</div>
 						<div class="dress__per" data-aos="fade-left" data-aos-duration="2000">
@@ -322,11 +327,17 @@
 									<img src="img/hist3.webp" class="history__img">
 								</div>
 							</div>
-							<img
-								src="img/arrow-frame.svg"
-								class="history__frame"
-								alt=""
-							>
+							<svg class="history__frame"
+								width="1096"
+								height="826"
+								viewBox="0 0 1096 826"
+								xmlns="http://www.w3.org/2000/svg">
+								<path
+									fill="#d7a79a"
+									fill-rule="evenodd"
+									clip-rule="evenodd"
+									d="M0 340.391 L1096 0 L1096 826 L0 472.055 Z M11 340.369 L1096 57.6963 L1096 768.251 L11 472.025 Z"/>
+							</svg>
 						</div>
 					</div>
 					<div class="history__info">
@@ -342,7 +353,9 @@
 							</p>
 						</div>
 						<a href="#meet" class="go_to">
-							<img src="img/go.svg" alt="" class="svg">
+							<svg width="68" height="15" viewBox="0 0 68 15" fill="none" xmlns="http://www.w3.org/2000/svg">
+								<path opacity="0.5" d="M67.7071 8.07088C68.0976 7.68035 68.0976 7.04719 67.7071 6.65666L61.3431 0.292702C60.9526 -0.0978227 60.3195 -0.0978227 59.9289 0.292702C59.5384 0.683226 59.5384 1.31639 59.9289 1.70692L65.5858 7.36377L59.9289 13.0206C59.5384 13.4111 59.5384 14.0443 59.9289 14.4348C60.3195 14.8254 60.9526 14.8254 61.3431 14.4348L67.7071 8.07088ZM0 7.36377V8.36377H67V7.36377V6.36377H0V7.36377Z" fill="black"/>
+							</svg>
 						</a>
 					</div>
 				</div>
@@ -875,7 +888,7 @@
 							Есть ли у нас свадебный хештег?
 						</h3>
 						<p>
-							Да, у нас есть свадебный хеш тег, вы можете найти его в блоке контактов или просто перейдяя по <a href="#" target="_blank"> этой ссылке</a>.
+							Да, у нас есть свадебный хеш тег, вы можете найти его в блоке контактов или просто перейдяя по <a href="#" target="_blank" rel="noopener noreferrer"> этой ссылке</a>.
 						</p>
 					</div>
 					<div class="faq__item">
@@ -941,177 +954,701 @@
 						</div>
 
 					</div>
-					<div class="guest__content">
-						<div class="guest__item guest__item_1" data-aos="fade-right" data-aos-duration="400">
-							<h3>
-								Ваши <br>
-								инициалы
-							</h3>
-							<input type="text" placeholder="Как к вам обращаться" class="guest__input">
-						</div>
-						<div class="guest__item guest__item_2" data-aos="fade-right" data-aos-duration="800">
-							<h3>
-								Как будете
-								добираться?
-							</h3>
-							<div class="guest__switches">
-								<label class="switch">
-									<input type="checkbox" name="self_arrival" checked>
-									<span class="switch__slider"></span>
-									<span class="switch__text">Я приеду сам</span>
-								</label>
+					<div class="guest__forms">
+						<div class="guest__content active" data-guest="0">
+							<div class="guest__item guest__item_1" data-aos="fade-right" data-aos-duration="400">
+								<h3>
+									Ваши <br>
+									инициалы
+								</h3>
+								<input type="text" placeholder="Как к вам обращаться" class="guest__input">
+							</div>
+							<div class="guest__item guest__item_2" data-aos="fade-right" data-aos-duration="800">
+								<h3>
+									Как будете
+									добираться?
+								</h3>
+								<div class="guest__switches">
+									<label class="switch">
+										<input type="checkbox" name="self_arrival" checked>
+										<span class="switch__slider"></span>
+										<span class="switch__text">Я приеду сам</span>
+									</label>
 
-								<label class="switch">
-									<input type="checkbox" name="transfer">
-									<span class="switch__slider"></span>
-									<span class="switch__text">Нужен трансфер</span>
-								</label>
+									<label class="switch">
+										<input type="checkbox" name="transfer">
+										<span class="switch__slider"></span>
+										<span class="switch__text">Нужен трансфер</span>
+									</label>
+								</div>
+							</div>
+							<div class="guest__item guest__item_3" data-aos="fade-right" data-aos-duration="1200">
+								<h3>
+									Присутствие <br>
+									на празднике
+								</h3>
+								<div class="guest__radios">
+									<label class="guest__radio">
+										<input type="radio" name="attendance">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Я буду на свадьбе</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="attendance">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Я не смогу прийти</span>
+									</label>
+								</div>
+							</div>
+							<div class="guest__item guest__item_4" data-aos="fade-right" data-aos-duration="1600">
+								<h3>
+									Вы будете <br>
+									со спутником?
+								</h3>
+								<div class="guest__radios">
+									<label class="guest__radio">
+										<input type="radio" name="guests" checked>
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Приду один (одна)</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="guests">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Будет 1 гость</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="guests">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Будет 2 гостя</span>
+									</label>
+								</div>
+							</div>
+							<div class="guest__item guest__item_5" data-aos="fade-right" data-aos-duration="2200">
+								<h3>
+									Что будете <br>
+									Пить? *
+								</h3>
+								<div class="guest__checks">
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Вино</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Шампанское</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Водка</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Виски</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Коньяк</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Без алкогольное</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Коктейли</span>
+									</label>
+								</div>
+								<p class="guest__sub">
+									Можно выбрать несколько вариантов
+								</p>
+							</div>
+							<div class="guest__item guest__item_6" data-aos="fade-right" data-aos-duration="2600">
+								<h3>
+									Что будете <br>
+									Есть *
+								</h3>
+								<div class="guest__radios">
+									<label class="guest__radio">
+										<input type="radio" name="food" checked>
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Мясо</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Птица</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Рыба</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Овощи, фрукты</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Вегетарианское</span>
+									</label>
+								</div>
+							</div>
+							<div class="guest__item guest__item_7" data-aos="fade-right" data-aos-duration="2800">
+								<h3>
+									Есть ли у вас <br>
+									аллергии?
+								</h3>
+								<div class="guest__field">
+									<textarea name="allergy" placeholder="Опишите"></textarea>
+								</div>
+							</div>
+							<div class="guest__item guest__item_8" data-aos="fade-right" data-aos-duration="3400">
+								<h3>
+									Ваши личные <br>
+									пожелания
+								</h3>
+								<div class="guest__field">
+									<textarea 
+										name="wishes" placeholder="Опишите предпочтения"></textarea>
+								</div>
 							</div>
 						</div>
-						<div class="guest__item guest__item_3" data-aos="fade-right" data-aos-duration="1200">
-							<h3>
-								Присутствие <br>
-								на празднике
-							</h3>
-							<div class="guest__radios">
-								<label class="guest__radio">
-									<input type="radio" name="attendance">
-									<span class="guest__radio-box"></span>
-									<span class="guest__radio-text">Я буду на свадьбе</span>
-								</label>
+						<div class="guest__content" data-guest="1">
+							<div class="guest__item guest__item_1" data-aos="fade-right" data-aos-duration="400">
+								<h3>
+									Ваши <br>
+									инициалы
+								</h3>
+								<input type="text" placeholder="Как к вам обращаться" class="guest__input">
+							</div>
+							<div class="guest__item guest__item_2" data-aos="fade-right" data-aos-duration="800">
+								<h3>
+									Как будете
+									добираться?
+								</h3>
+								<div class="guest__switches">
+									<label class="switch">
+										<input type="checkbox" name="self_arrival" checked>
+										<span class="switch__slider"></span>
+										<span class="switch__text">Я приеду сам</span>
+									</label>
 
-								<label class="guest__radio">
-									<input type="radio" name="attendance">
-									<span class="guest__radio-box"></span>
-									<span class="guest__radio-text">Я не смогу прийти</span>
-								</label>
+									<label class="switch">
+										<input type="checkbox" name="transfer">
+										<span class="switch__slider"></span>
+										<span class="switch__text">Нужен трансфер</span>
+									</label>
+								</div>
+							</div>
+							<div class="guest__item guest__item_3" data-aos="fade-right" data-aos-duration="1200">
+								<h3>
+									Присутствие <br>
+									на празднике
+								</h3>
+								<div class="guest__radios">
+									<label class="guest__radio">
+										<input type="radio" name="attendance">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Я буду на свадьбе</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="attendance">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Я не смогу прийти</span>
+									</label>
+								</div>
+							</div>
+							<div class="guest__item guest__item_4" data-aos="fade-right" data-aos-duration="1600">
+								<h3>
+									Вы будете <br>
+									со спутником?
+								</h3>
+								<div class="guest__radios">
+									<label class="guest__radio">
+										<input type="radio" name="guests" checked>
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Приду один (одна)</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="guests">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Будет 1 гость</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="guests">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Будет 2 гостя</span>
+									</label>
+								</div>
+							</div>
+							<div class="guest__item guest__item_5" data-aos="fade-right" data-aos-duration="2200">
+								<h3>
+									Что будете <br>
+									Пить? *
+								</h3>
+								<div class="guest__checks">
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Вино</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Шампанское</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Водка</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Виски</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Коньяк</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Без алкогольное</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Коктейли</span>
+									</label>
+								</div>
+								<p class="guest__sub">
+									Можно выбрать несколько вариантов
+								</p>
+							</div>
+							<div class="guest__item guest__item_6" data-aos="fade-right" data-aos-duration="2600">
+								<h3>
+									Что будете <br>
+									Есть *
+								</h3>
+								<div class="guest__radios">
+									<label class="guest__radio">
+										<input type="radio" name="food" checked>
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Мясо</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Птица</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Рыба</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Овощи, фрукты</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Вегетарианское</span>
+									</label>
+								</div>
+							</div>
+							<div class="guest__item guest__item_7" data-aos="fade-right" data-aos-duration="2800">
+								<h3>
+									Есть ли у вас <br>
+									аллергии?
+								</h3>
+								<div class="guest__field">
+									<textarea name="allergy" placeholder="Опишите"></textarea>
+								</div>
+							</div>
+							<div class="guest__item guest__item_8" data-aos="fade-right" data-aos-duration="3400">
+								<h3>
+									Ваши личные <br>
+									пожелания
+								</h3>
+								<div class="guest__field">
+									<textarea 
+										name="wishes" placeholder="Опишите предпочтения"></textarea>
+								</div>
 							</div>
 						</div>
-						<div class="guest__item guest__item_4" data-aos="fade-right" data-aos-duration="1600">
-							<h3>
-								Вы будете <br>
-								со спутником?
-							</h3>
-							<div class="guest__radios">
-								<label class="guest__radio">
-									<input type="radio" name="guests" checked>
-									<span class="guest__radio-box"></span>
-									<span class="guest__radio-text">Приду один (одна)</span>
-								</label>
+						<div class="guest__content" data-guest="2">
+							<div class="guest__item guest__item_1" data-aos="fade-right" data-aos-duration="400">
+								<h3>
+									Ваши <br>
+									инициалы
+								</h3>
+								<input type="text" placeholder="Как к вам обращаться" class="guest__input">
+							</div>
+							<div class="guest__item guest__item_2" data-aos="fade-right" data-aos-duration="800">
+								<h3>
+									Как будете
+									добираться?
+								</h3>
+								<div class="guest__switches">
+									<label class="switch">
+										<input type="checkbox" name="self_arrival" checked>
+										<span class="switch__slider"></span>
+										<span class="switch__text">Я приеду сам</span>
+									</label>
 
-								<label class="guest__radio">
-									<input type="radio" name="guests">
-									<span class="guest__radio-box"></span>
-									<span class="guest__radio-text">Будет 1 гость</span>
-								</label>
+									<label class="switch">
+										<input type="checkbox" name="transfer">
+										<span class="switch__slider"></span>
+										<span class="switch__text">Нужен трансфер</span>
+									</label>
+								</div>
+							</div>
+							<div class="guest__item guest__item_3" data-aos="fade-right" data-aos-duration="1200">
+								<h3>
+									Присутствие <br>
+									на празднике
+								</h3>
+								<div class="guest__radios">
+									<label class="guest__radio">
+										<input type="radio" name="attendance">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Я буду на свадьбе</span>
+									</label>
 
-								<label class="guest__radio">
-									<input type="radio" name="guests">
-									<span class="guest__radio-box"></span>
-									<span class="guest__radio-text">Будет 2 гостя</span>
-								</label>
+									<label class="guest__radio">
+										<input type="radio" name="attendance">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Я не смогу прийти</span>
+									</label>
+								</div>
+							</div>
+							<div class="guest__item guest__item_4" data-aos="fade-right" data-aos-duration="1600">
+								<h3>
+									Вы будете <br>
+									со спутником?
+								</h3>
+								<div class="guest__radios">
+									<label class="guest__radio">
+										<input type="radio" name="guests" checked>
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Приду один (одна)</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="guests">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Будет 1 гость</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="guests">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Будет 2 гостя</span>
+									</label>
+								</div>
+							</div>
+							<div class="guest__item guest__item_5" data-aos="fade-right" data-aos-duration="2200">
+								<h3>
+									Что будете <br>
+									Пить? *
+								</h3>
+								<div class="guest__checks">
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Вино</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Шампанское</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Водка</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Виски</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Коньяк</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Без алкогольное</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Коктейли</span>
+									</label>
+								</div>
+								<p class="guest__sub">
+									Можно выбрать несколько вариантов
+								</p>
+							</div>
+							<div class="guest__item guest__item_6" data-aos="fade-right" data-aos-duration="2600">
+								<h3>
+									Что будете <br>
+									Есть *
+								</h3>
+								<div class="guest__radios">
+									<label class="guest__radio">
+										<input type="radio" name="food" checked>
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Мясо</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Птица</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Рыба</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Овощи, фрукты</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Вегетарианское</span>
+									</label>
+								</div>
+							</div>
+							<div class="guest__item guest__item_7" data-aos="fade-right" data-aos-duration="2800">
+								<h3>
+									Есть ли у вас <br>
+									аллергии?
+								</h3>
+								<div class="guest__field">
+									<textarea name="allergy" placeholder="Опишите"></textarea>
+								</div>
+							</div>
+							<div class="guest__item guest__item_8" data-aos="fade-right" data-aos-duration="3400">
+								<h3>
+									Ваши личные <br>
+									пожелания
+								</h3>
+								<div class="guest__field">
+									<textarea 
+										name="wishes" placeholder="Опишите предпочтения"></textarea>
+								</div>
 							</div>
 						</div>
-						<div class="guest__item guest__item_5" data-aos="fade-right" data-aos-duration="2200">
-							<h3>
-								Что будете <br>
-								Пить? *
-							</h3>
-							<div class="guest__checks">
-								<label class="guest__check">
-									<input type="checkbox" name="alcohol">
-									<span class="guest__check-box"></span>
-									<span class="guest__check-text">Вино</span>
-								</label>
-								<label class="guest__check">
-									<input type="checkbox" name="alcohol">
-									<span class="guest__check-box"></span>
-									<span class="guest__check-text">Шампанское</span>
-								</label>
-								<label class="guest__check">
-									<input type="checkbox" name="alcohol">
-									<span class="guest__check-box"></span>
-									<span class="guest__check-text">Водка</span>
-								</label>
-								<label class="guest__check">
-									<input type="checkbox" name="alcohol">
-									<span class="guest__check-box"></span>
-									<span class="guest__check-text">Виски</span>
-								</label>
-								<label class="guest__check">
-									<input type="checkbox" name="alcohol">
-									<span class="guest__check-box"></span>
-									<span class="guest__check-text">Коньяк</span>
-								</label>
-								<label class="guest__check">
-									<input type="checkbox" name="alcohol">
-									<span class="guest__check-box"></span>
-									<span class="guest__check-text">Без алкогольное</span>
-								</label>
-								<label class="guest__check">
-									<input type="checkbox" name="alcohol">
-									<span class="guest__check-box"></span>
-									<span class="guest__check-text">Коктейли</span>
-								</label>
+						<div class="guest__content" data-guest="3">
+							<div class="guest__item guest__item_1" data-aos="fade-right" data-aos-duration="400">
+								<h3>
+									Ваши <br>
+									инициалы
+								</h3>
+								<input type="text" placeholder="Как к вам обращаться" class="guest__input">
 							</div>
-							<p class="guest__sub">
-								Можно выбрать несколько вариантов
-							</p>
-						</div>
-						<div class="guest__item guest__item_6" data-aos="fade-right" data-aos-duration="2600">
-							<h3>
-								Что будете <br>
-								Есть *
-							</h3>
-							<div class="guest__radios">
-								<label class="guest__radio">
-									<input type="radio" name="food" checked>
-									<span class="guest__radio-box"></span>
-									<span class="guest__radio-text">Мясо</span>
-								</label>
+							<div class="guest__item guest__item_2" data-aos="fade-right" data-aos-duration="800">
+								<h3>
+									Как будете
+									добираться?
+								</h3>
+								<div class="guest__switches">
+									<label class="switch">
+										<input type="checkbox" name="self_arrival" checked>
+										<span class="switch__slider"></span>
+										<span class="switch__text">Я приеду сам</span>
+									</label>
 
-								<label class="guest__radio">
-									<input type="radio" name="food">
-									<span class="guest__radio-box"></span>
-									<span class="guest__radio-text">Птица</span>
-								</label>
-
-								<label class="guest__radio">
-									<input type="radio" name="food">
-									<span class="guest__radio-box"></span>
-									<span class="guest__radio-text">Рыба</span>
-								</label>
-
-								<label class="guest__radio">
-									<input type="radio" name="food">
-									<span class="guest__radio-box"></span>
-									<span class="guest__radio-text">Овощи, фрукты</span>
-								</label>
-
-								<label class="guest__radio">
-									<input type="radio" name="food">
-									<span class="guest__radio-box"></span>
-									<span class="guest__radio-text">Вегетарианское</span>
-								</label>
+									<label class="switch">
+										<input type="checkbox" name="transfer">
+										<span class="switch__slider"></span>
+										<span class="switch__text">Нужен трансфер</span>
+									</label>
+								</div>
 							</div>
-						</div>
-						<div class="guest__item guest__item_7" data-aos="fade-right" data-aos-duration="2800">
-							<h3>
-								Есть ли у вас <br>
-								аллергии?
-							</h3>
-							<div class="guest__field">
-								<textarea name="allergy" placeholder="Опишите"></textarea>
+							<div class="guest__item guest__item_3" data-aos="fade-right" data-aos-duration="1200">
+								<h3>
+									Присутствие <br>
+									на празднике
+								</h3>
+								<div class="guest__radios">
+									<label class="guest__radio">
+										<input type="radio" name="attendance">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Я буду на свадьбе</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="attendance">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Я не смогу прийти</span>
+									</label>
+								</div>
 							</div>
-						</div>
-						<div class="guest__item guest__item_8" data-aos="fade-right" data-aos-duration="3400">
-							<h3>
-								Ваши личные <br>
-								пожелания
-							</h3>
-							<div class="guest__field">
-								<textarea 
-									name="wishes" placeholder="Опишите предпочтения"></textarea>
+							<div class="guest__item guest__item_4" data-aos="fade-right" data-aos-duration="1600">
+								<h3>
+									Вы будете <br>
+									со спутником?
+								</h3>
+								<div class="guest__radios">
+									<label class="guest__radio">
+										<input type="radio" name="guests" checked>
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Приду один (одна)</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="guests">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Будет 1 гость</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="guests">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Будет 2 гостя</span>
+									</label>
+								</div>
+							</div>
+							<div class="guest__item guest__item_5" data-aos="fade-right" data-aos-duration="2200">
+								<h3>
+									Что будете <br>
+									Пить? *
+								</h3>
+								<div class="guest__checks">
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Вино</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Шампанское</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Водка</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Виски</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Коньяк</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Без алкогольное</span>
+									</label>
+									<label class="guest__check">
+										<input type="checkbox" name="alcohol">
+										<span class="guest__check-box"></span>
+										<span class="guest__check-text">Коктейли</span>
+									</label>
+								</div>
+								<p class="guest__sub">
+									Можно выбрать несколько вариантов
+								</p>
+							</div>
+							<div class="guest__item guest__item_6" data-aos="fade-right" data-aos-duration="2600">
+								<h3>
+									Что будете <br>
+									Есть *
+								</h3>
+								<div class="guest__radios">
+									<label class="guest__radio">
+										<input type="radio" name="food" checked>
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Мясо</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Птица</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Рыба</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Овощи, фрукты</span>
+									</label>
+
+									<label class="guest__radio">
+										<input type="radio" name="food">
+										<span class="guest__radio-box"></span>
+										<span class="guest__radio-text">Вегетарианское</span>
+									</label>
+								</div>
+							</div>
+							<div class="guest__item guest__item_7" data-aos="fade-right" data-aos-duration="2800">
+								<h3>
+									Есть ли у вас <br>
+									аллергии?
+								</h3>
+								<div class="guest__field">
+									<textarea name="allergy" placeholder="Опишите"></textarea>
+								</div>
+							</div>
+							<div class="guest__item guest__item_8" data-aos="fade-right" data-aos-duration="3400">
+								<h3>
+									Ваши личные <br>
+									пожелания
+								</h3>
+								<div class="guest__field">
+									<textarea 
+										name="wishes" placeholder="Опишите предпочтения"></textarea>
+								</div>
 							</div>
 						</div>
 					</div>

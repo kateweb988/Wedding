@@ -10,8 +10,6 @@ document.addEventListener('DOMContentLoaded', () => {
 
 	initAnchorScroll();
 
-	initSvgReplace();
-
 	initCountdown();
 
 	initProgramSelect();
@@ -24,9 +22,11 @@ document.addEventListener('DOMContentLoaded', () => {
 
 	initProgramLocationLinks();
 
-  initGallery();
+	initGallery();
 
-  initAos();
+	initAos();
+
+	initGuestFormNames();
 
 });
 
@@ -135,51 +135,6 @@ function initAnchorScroll() {
   });
 }
 
-// Замена SVG
-function initSvgReplace() {
-  const svgImages = document.querySelectorAll('img.svg');
-
-  svgImages.forEach((img) => {
-    const imgURL = img.getAttribute('src');
-
-    fetch(imgURL)
-      .then((response) => response.text())
-      .then((data) => {
-        const parser = new DOMParser();
-        const xmlDoc = parser.parseFromString(data, 'image/svg+xml');
-        const svg = xmlDoc.querySelector('svg');
-
-        if (!svg) return;
-
-        if (img.id) {
-          svg.setAttribute('id', img.id);
-        }
-
-        if (img.className) {
-          svg.setAttribute('class', `${img.className} replaced-svg`);
-        }
-
-        svg.removeAttribute('xmlns:a');
-
-        if (
-          !svg.getAttribute('viewBox') &&
-          svg.getAttribute('width') &&
-          svg.getAttribute('height')
-        ) {
-          svg.setAttribute(
-            'viewBox',
-            `0 0 ${svg.getAttribute('width')} ${svg.getAttribute('height')}`
-          );
-        }
-
-        img.parentNode.replaceChild(svg, img);
-      })
-      .catch((error) => {
-        console.error(`Ошибка при загрузке SVG: ${imgURL}`, error);
-      });
-  });
-}
-
 // Таймер
 function initCountdown() {
   const days = document.getElementById('days');
@@ -239,35 +194,33 @@ function initGuestSelect() {
 	const current = select.querySelector('.guest-select__current');
 	const currentText = select.querySelector('.guest-select__text') || current;
 	const items = select.querySelectorAll('.guest-select__item');
+
+	const forms = document.querySelectorAll('.guest__content');
+
 	const hiddenInput = document.getElementById('selectedGuest');
 
 	current.addEventListener('click', () => {
 		select.classList.toggle('active');
 	});
 
-	items.forEach(item => {
+	items.forEach((item, index) => {
 
 		item.addEventListener('click', () => {
 
 			const value = item.textContent.trim();
 
-			// меняем текст кнопки
-			if (currentText) {
-				currentText.textContent = value;
-			} else {
-				current.textContent = value;
-			}
+			currentText.textContent = value;
 
-			// обновляем hidden input
 			if (hiddenInput) {
 				hiddenInput.value = value;
 			}
 
-			// активный пункт
 			items.forEach(el => el.classList.remove('active'));
 			item.classList.add('active');
 
-			// закрываем список
+			forms.forEach(form => form.classList.remove('active'));
+			forms[index]?.classList.add('active');
+
 			select.classList.remove('active');
 
 		});
@@ -283,6 +236,63 @@ function initGuestSelect() {
 	});
 
 }
+
+function initGuestFormNames() {
+
+	const forms = document.querySelectorAll('.guest__content');
+
+	forms.forEach((form, guestIndex) => {
+
+		const suffix = guestIndex + 1;
+
+		// RADIO
+		form.querySelectorAll('input[type="radio"]').forEach(input => {
+
+			const originalName = input.dataset.originalName || input.name;
+
+			input.dataset.originalName = originalName;
+
+			input.name = `${originalName}_${suffix}`;
+
+		});
+
+		// CHECKBOX
+		form.querySelectorAll('input[type="checkbox"]').forEach(input => {
+
+			const originalName = input.dataset.originalName || input.name;
+
+			input.dataset.originalName = originalName;
+
+			input.name = `${originalName}_${suffix}`;
+
+		});
+
+		// TEXTAREA
+		form.querySelectorAll('textarea').forEach(textarea => {
+
+			const originalName = textarea.dataset.originalName || textarea.name;
+
+			textarea.dataset.originalName = originalName;
+
+			textarea.name = `${originalName}_${suffix}`;
+
+		});
+
+		// TEXT
+		form.querySelectorAll('input[type="text"]').forEach(input => {
+
+			const originalName = input.dataset.originalName || input.name || 'name';
+
+			input.dataset.originalName = originalName;
+
+			input.name = `${originalName}_${suffix}`;
+
+		});
+
+	});
+
+}
+
 function initProgramSelect() {
 
 	const select = document.querySelector('.select');
@@ -857,8 +867,7 @@ function initAos() {
 	AOS.init({
     duration: 900,
     once: true,
-    offset: 80,
-    disable: window.innerWidth < 768
+    offset: 80
   });
 
 }

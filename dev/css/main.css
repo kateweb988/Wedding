@@ -523,14 +523,14 @@ input:-moz-placeholder {
   position: relative;
   top: 2px;
 }
-.main__btn .svg {
+.main__btn svg {
   margin-left: 4px;
 }
 .main__btn:hover {
   background: var(--color-primary);
   color: var(--color-text-white);
 }
-.main__btn:hover .svg path {
+.main__btn:hover svg path {
   stroke: var(--color-text-white);
 }
 
@@ -1382,10 +1382,13 @@ input:-moz-placeholder {
   font-size: 14px;
 }
 .guest__content {
-  display: flex;
   justify-content: center;
   gap: 27px;
   flex-wrap: wrap;
+  display: none;
+}
+.guest__content.active {
+  display: flex;
 }
 .guest__item {
   border: 1px solid var(--color-text-white);
@@ -1882,7 +1885,7 @@ body.no-scroll {
   position: relative;
   top: 10px;
 }
-.history .go_to:hover .svg path {
+.history .go_to:hover svg path {
   fill: var(--color-primary);
 }
 .history__images {
@@ -1960,7 +1963,7 @@ body.no-scroll {
 .dress__color {
   width: 60px;
   height: 60px;
-  background: #ff0000;
+  object-fit: cover;
   border-radius: 50%;
   margin-left: 16px;
   flex: 1 0 auto;
