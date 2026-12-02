@@ -136,6 +136,7 @@ function initAnchorScroll() {
 }
 
 // Таймер
+// Таймер
 function initCountdown() {
   const days = document.getElementById('days');
   const hours = document.getElementById('hours');
@@ -144,7 +145,7 @@ function initCountdown() {
 
   if (!days || !hours || !minutes || !seconds) return;
 
-  const targetDate = new Date('2026-10-19T00:00:00').getTime();
+  const targetDate = new Date('2027-10-19T00:00:00').getTime();
 
   function updateTimer() {
     const distance = targetDate - Date.now();
@@ -160,9 +161,7 @@ function initCountdown() {
     }
 
     const d = Math.floor(distance / (1000 * 60 * 60 * 24));
-    const h = Math.floor(
-      (distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60)
-    );
+    const h = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
     const m = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
     const s = Math.floor((distance % (1000 * 60)) / 1000);
 
