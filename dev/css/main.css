@@ -666,7 +666,7 @@ input:-moz-placeholder {
   position: relative;
 }
 .calendar__day.active:after {
-  content: "День свадьбы";
+  content: "День весілля";
   display: block;
   font-family: "Jikharev";
   font-size: clamp(24px, 21.71px + 0.71vw, 32px);
