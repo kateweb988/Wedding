@@ -2962,7 +2962,7 @@ body.no-scroll {
     margin-left: -20px;
   }
   .wish {
-    padding: 67px 0 200px;
+    padding: 67px 0;
   }
   .wish__wrap img {
     bottom: -285px;
